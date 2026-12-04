@@ -54,7 +54,7 @@
     "brfs": "^2.0.2",
     "c8": "^10.1.2",
     "canvas": "^2.11.2",
-    "copy-webpack-plugin": "^12.0.2",
+    "copy-webpack-plugin": "^14.0.0",
     "eslint": "^8.0.1",
     "eslint-config-love": "^52.0.0",
     "eslint-config-prettier": "^9.1.0",
